@@ -1,5 +1,11 @@
 [
   {
+    "filename": "20261214_063727.jpg",
+    "path": "/home/blueberry/code/my-window/20261214_063727.jpg",
+    "size_bytes": 1504346,
+    "modified": "2026-12-14 06:37:27"
+  },
+  {
     "filename": "20261214_042027.jpg",
     "path": "/home/blueberry/code/my-window/20261214_042027.jpg",
     "size_bytes": 1342775,
@@ -52,11 +58,5 @@
     "path": "/home/blueberry/code/my-window/20261213_100227.jpg",
     "size_bytes": 655253,
     "modified": "2026-12-13 10:02:27"
-  },
-  {
-    "filename": "20261213_074527.jpg",
-    "path": "/home/blueberry/code/my-window/20261213_074527.jpg",
-    "size_bytes": 1297565,
-    "modified": "2026-12-13 07:45:27"
   }
 ]
